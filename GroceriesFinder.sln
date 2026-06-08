@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GroceriesFinder", "GroceriesFinder\GroceriesFinder.csproj", "{ED7F52B2-5EAB-4349-8551-7F86DAF28CF3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{AF8080B5-0B9A-4132-823A-DDC0FBE2914C}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+		.env = .env
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED7F52B2-5EAB-4349-8551-7F86DAF28CF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED7F52B2-5EAB-4349-8551-7F86DAF28CF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED7F52B2-5EAB-4349-8551-7F86DAF28CF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED7F52B2-5EAB-4349-8551-7F86DAF28CF3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
